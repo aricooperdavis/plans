@@ -1177,6 +1177,18 @@
       ]
     },
     {
+      "scan_url_id": "00109SZM",
+      "plan_title": "WHEAL WENTWORTH",
+      "feature_id": "21867174.0",
+      "wgs84Extent": [
+        [-5.2395904, 50.2267015],
+        [-5.2384764, 50.2102615],
+        [-5.2105708, 50.2110364],
+        [-5.2116754, 50.227477],
+        [-5.2395904, 50.2267015]
+      ]
+    },
+    {
       "scan_url_id": "00109SZT",
       "plan_title": "KITTY WEST REYNOLDS THOMAS WHEAL FRIENDLY",
       "feature_id": "21866525.0",
