@@ -1669,6 +1669,18 @@
       ]
     },
     {
+      "scan_url_id": "00109YNG",
+      "plan_title": "WHEAL VOR UNITED GREAT CARLEEN PENHALE WHEAL VOR POLLADRAS SITHNEY WHEEL BULLER SITHNEY WHEAL METAL WHEAL CORN WHEAL GWINZE WHEAL METAL WHEAL VOR NORTH WHEAL VREAH",
+      "feature_id": "21864850.0",
+      "wgs84Extent": [
+        [-5.3349718, 50.1357286],
+        [-5.3344374, 50.1280486],
+        [-5.3187115, 50.1284995],
+        [-5.3192433, 50.1361797],
+        [-5.3349718, 50.1357286]
+      ]
+    },
+    {
       "scan_url_id": "00109YO6",
       "plan_title": "GUSTAVUS",
       "feature_id": "21865948.0",
