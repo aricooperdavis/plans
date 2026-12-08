@@ -2269,6 +2269,18 @@
       ]
     },
     {
+      "scan_url_id": "0010AC1W",
+      "plan_title": "WHEAL WIDDEN WHEAL NOON WHEAL VALLS",
+      "feature_id": "21863477.0",
+      "wgs84Extent": [
+        [-5.2606435, 50.1284634],
+        [-5.2598075, 50.1161667],
+        [-5.2463942, 50.1165428],
+        [-5.2472268, 50.1288397],
+        [-5.2606435, 50.1284634]
+      ]
+    },
+    {
       "scan_url_id": "0010AC26",
       "plan_title": "WHEAL FRANCES SOUTH",
       "feature_id": "21863278.0",
